@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fpatients\u002F[id]","\u002Fpatients\u002F[id]\u002Fdocuments","\u002Fpatients\u002F[id]\u002Fupdate"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
